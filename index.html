@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiko Milano Türkiye</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <input type="text" placeholder="Ürün ara...">
+        <div class="logo">
+            <span class="marka-kiko">KIKO</span>
+            <span class="marka-milano">MILANO</span>
+        </div>
+            <div class="user-actions">
+                <a href="giris.html">Hesabım</a>
+            </div>
+        </div>
+       
+    </header>
+
+    <main>
+        <section id="popüler-kategoriler">
+            <h2>Kategoriler</h2>
+            <div class="grid-container">
+               
+                <a href="dudak.html" class="kategori-kart">
+                    <img src="dudak.jpg" alt="Dudak"><p>Dudak</p>
+                </a>
+                
+                <a href="goz.html" class="kategori-kart">
+                    <img src="goz.jpg" alt="Göz"><p>Göz</p>
+                </a>
+                
+                <a href="ten.html" class="kategori-kart">
+                    <img src="ten.jpg" alt="Ten"><p>Yüz</p>
+                </a>
+                
+                <a href="cilt.html" class="kategori-kart">
+                    <img src="cilt.jpg" alt="Cilt Bakımı"><p>Cilt Bakımı</p>
+                </a>
+
+            </div>
+        </section>
+        
+    </main>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const mail = params.get('email');
+if (mail) {
+  document.querySelector('.user-actions a').textContent = mail;
+}
+    
+</script>
+
+</body>
+</html>
