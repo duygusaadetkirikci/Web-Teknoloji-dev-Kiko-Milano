@@ -47,12 +47,28 @@
         
     </main>
 
-    <form onsubmit="alert('Mesajınız gönderildi!'); return false;">
-  <input type="text" placeholder="Adınız" required>
-  <input type="email" placeholder="E-posta Adresiniz" required>
-  <textarea placeholder="Mesajınız" required></textarea>
-  <button type="submit">Gönder</button>
-    </form>
+    <section class="contact">
+ <h2>Bizimle İletişime Geçin</h2>
+ <form action="#" onsubmit="return false;">
+    <label>
+      Adınız
+      <input type="text" name="ad" autocomplete="given-name" required>
+ </label>
+    <label>
+      Soyadınız
+      <input type="text" name="soyad" autocomplete="family-name" required>
+</label>
+    <label>
+      E-mail
+      <input type="email" name="email" autocomplete="email" required>
+ </label>
+    <label>
+      Mesajınız
+      <textarea name="mesaj" rows="5" required></textarea>
+</label>
+    <button type="submit">Gönder</button>
+ </form>
+    </section>
 
 <script>
 
