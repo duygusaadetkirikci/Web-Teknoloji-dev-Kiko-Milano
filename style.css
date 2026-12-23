@@ -225,3 +225,46 @@ header h1 {
     text-align: center;
     width: 100%;
 }
+
+.contact {
+ padding: 32px 16px;
+ background: #fff;
+ border-top: 1px solid #eee;
+}
+
+.contact h2 {
+ text-align: center;
+ margin: 0 0 16px;
+}
+
+.contact form {
+ max-width: 480px;
+ margin: 0 auto;
+}
+
+.contact label {
+  display: block;
+ margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px;
+ border: 1px solid #ddd;
+ border-radius: 8px;
+ box-sizing: border-box;
+}
+
+.contact textarea { resize: vertical; }
+
+.contact button {
+ margin-top: 8px;
+ padding: 10px 16px;
+ border: none;
+ border-radius: 999px;
+ cursor: pointer;
+ background: #ff7eb3;
+ color: #fff;
+}
