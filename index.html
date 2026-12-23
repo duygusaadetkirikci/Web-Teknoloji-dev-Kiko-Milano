@@ -47,6 +47,13 @@
         
     </main>
 
+    <form onsubmit="alert('Mesajınız gönderildi!'); return false;">
+  <input type="text" placeholder="Adınız" required>
+  <input type="email" placeholder="E-posta Adresiniz" required>
+  <textarea placeholder="Mesajınız" required></textarea>
+  <button type="submit">Gönder</button>
+    </form>
+
 <script>
 
 const params = new URLSearchParams(window.location.search);
